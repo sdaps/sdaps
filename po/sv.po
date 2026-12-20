@@ -8,16 +8,17 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-16 20:26+0100\n"
-"PO-Revision-Date: 2020-08-20 16:36+0000\n"
-"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/sdaps/master/sv/"
-">\n"
+"PO-Revision-Date: 2026-12-20 16:19+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/sdaps/master/sv/>"
+"\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.2.1-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: sdaps/script.py:42
 msgid "SDAPS -- Paper based survey tool."
@@ -25,7 +26,7 @@ msgstr "SDAPS -- Pappersbaserad enkätverktyg"
 
 #: sdaps/script.py:47
 msgid "Display version and exit"
-msgstr ""
+msgstr "Visa version och avsluta"
 
 #. Set required as an attribute rather than kwarg so that it works with python <3.7
 #: sdaps/script.py:52
@@ -41,8 +42,7 @@ msgstr "projektkatalog | SDAPS Projektet."
 msgid ""
 "Invalid input file %s. You need to specify a (multipage) monochrome TIFF as "
 "input."
-msgstr ""
-"Ogiltig indata fil %s. Du måste ange en (flersidig) monokrom TIFF som indata."
+msgstr "Ogiltig indatafil %s. Ange en flersidig svartvit TIFF-fil som indata."
 
 #: sdaps/add/__init__.py:67
 #, python-format
@@ -50,33 +50,37 @@ msgid ""
 "Not adding %s because it has a wrong page count (needs to be a mulitple of "
 "%i)."
 msgstr ""
+"Lägger inte till %s eftersom sidantalet är fel (måste vara en multipel av %i)"
+"."
 
 #: sdaps/boxgallery/__init__.py:108
 #, python-format
 msgid "Rendering boxgallery for metric \"%s\"."
-msgstr ""
+msgstr "Skapar boxgallery för måttet \"%s\"."
 
 #: sdaps/log.py:37
 msgid "Warning: "
-msgstr ""
+msgstr "Varning: "
 
 #: sdaps/log.py:41
 msgid "Error: "
-msgstr ""
+msgstr "Fel: "
 
 #: sdaps/cmdline/__init__.py:15
 msgid "Export data from an SDAPS project."
-msgstr ""
+msgstr "Exportera data från ett SDAPS-projekt."
 
 #: sdaps/cmdline/__init__.py:16
 msgid ""
 "Export data from an SDAPS project. Please check the\n"
 "    documentation for the provided formats for more information."
 msgstr ""
+"Exportera data från ett SDAPS-projekt. Se\n"
+"    dokumentationen för mer information om formaten."
 
 #: sdaps/cmdline/__init__.py:26
 msgid "Import data into an SDAPS project."
-msgstr ""
+msgstr "Importera data till ett SDAPS-projekt."
 
 #: sdaps/cmdline/__init__.py:27
 msgid ""
@@ -85,18 +89,21 @@ msgid ""
 "more\n"
 "    information."
 msgstr ""
+"Importera data till ett SDAPS-projekt.\n"
+"    Detta är bara användbart i sällsynta\n"
+"    fall. Se dokumentationen för mer information."
 
 #: sdaps/cmdline/__init__.py:39
 msgid "Generate a report."
-msgstr ""
+msgstr "Skapa en rapport."
 
 #: sdaps/cmdline/__init__.py:47
 msgid "Create a new SDAPS project."
-msgstr ""
+msgstr "Skapa ett nytt SDAPS-projekt."
 
 #: sdaps/cmdline/add.py:31
 msgid "Add scanned questionnaires to the survey."
-msgstr ""
+msgstr "Lägg till skannade enkäter i undersökningen."
 
 #: sdaps/cmdline/add.py:32
 msgid ""
@@ -107,70 +114,80 @@ msgid ""
 "case\n"
 "    the data will be referenced using a relative path."
 msgstr ""
+"Det här kommandot lägger till skannade bilder i undersökningen.\n"
+"    Bilddata måste vara en svartvit TIFF-fil med 300 dpi (flera sidor). Du\n"
+"    kan välja att inte kopiera data till projektkatalogen. Då används\n"
+"    en relativ sökväg till data."
 
 #: sdaps/cmdline/add.py:38
 msgid "Convert given files and add the result."
-msgstr ""
+msgstr "Konvertera de angivna filerna och lägg till resultatet."
 
 #: sdaps/cmdline/add.py:43
 msgid ""
 "Do a 3D-transformation after finding the corner marks. If the\n"
 "        corner marks are not found then the image will be added as-is."
 msgstr ""
+"Gör en 3D-transformering när hörnmarkeringarna har hittats. Om\n"
+"        hörnmarkeringarna inte hittas bearbetas bilden som den är."
 
 #: sdaps/cmdline/add.py:49
 msgid ""
 "Force adding the images even if the page count is wrong (only use if you "
 "know what you are doing)."
 msgstr ""
+"Tvinga tillägg av bilderna även om sidantalet är fel (använd bara om du vet "
+"vad du gör)."
 
 #: sdaps/cmdline/add.py:53
 msgid "Copy the files into the directory (default)."
-msgstr ""
+msgstr "Kopiera filerna till katalogen (standard)."
 
 #: sdaps/cmdline/add.py:58
 msgid "Do not copy the files into the directory."
-msgstr ""
+msgstr "Kopiera inte filerna till katalogen."
 
 #: sdaps/cmdline/add.py:62
 msgid ""
 "Images contain a duplex scan of a simplex questionnaire (default: simplex "
 "scan)."
 msgstr ""
+"Bilderna innehåller en dubbelsidig skanning av en enkelsidig enkät "
+"(standard: enkelsidig skanning)."
 
 #: sdaps/cmdline/add.py:68 sdaps/cmdline/convert.py:48
 msgid "A number of TIFF image files."
-msgstr ""
+msgstr "Ett antal TIFF-bildfiler."
 
 #: sdaps/cmdline/add.py:94
 msgid "The --no-copy option is not compatible with --convert!"
-msgstr ""
+msgstr "Alternativet --no-copy är inte kompatibelt med --convert!"
 
 #: sdaps/cmdline/add.py:103
 msgid "Converting input files into a single temporary file."
-msgstr ""
+msgstr "Konverterar indatafilerna till en enda tillfällig fil."
 
 #: sdaps/cmdline/add.py:115
 msgid ""
 "The page count of the created temporary file does not work with this survey."
-msgstr ""
+msgstr "Sidantalet i den skapade tillfälliga filen passar inte undersökningen."
 
 #: sdaps/cmdline/add.py:120
 msgid "Running the conversion failed."
-msgstr ""
+msgstr "Konverteringen misslyckades."
 
 #: sdaps/cmdline/add.py:126
 #, python-format
 msgid "Processing %s"
-msgstr ""
+msgstr "Bearbetar %s"
 
 #: sdaps/cmdline/add.py:130 sdaps/reset/__init__.py:58
 msgid "Done"
-msgstr ""
+msgstr "Klart"
 
 #: sdaps/cmdline/annotate.py:28
 msgid "Annotate the questionnaire and show the recognized positions."
-msgstr ""
+msgstr "Annotera enkäten och visa de identifierade positionerna."
 
 #: sdaps/cmdline/annotate.py:29
 msgid ""
@@ -178,10 +195,13 @@ msgid ""
 "    annotated version of the questionnaire, with the information that SDAPS\n"
 "    knows about it overlayed on top."
 msgstr ""
+"Det här kommandot är främst ett\n"
+"    felsökningsverktyg. Det skapar en annoterad version\n"
+"    av enkäten med SDAPS information ovanpå."
 
 #: sdaps/cmdline/boxgallery.py:31
 msgid "Create PDFs with boxes sorted by the detection heuristics."
-msgstr ""
+msgstr "Skapa PDF-filer med rutorna sorterade efter identifieringsheuristik."
 
 #: sdaps/cmdline/boxgallery.py:32
 msgid ""
@@ -193,16 +213,22 @@ msgid ""
 "    will be created for each of the heuristics so that one can adjust the\n"
 "    values."
 msgstr ""
+"SDAPS använder flera heuristiker för att identifiera\n"
+"    kryssrutornas tillstånd. För varje heuristik finns en\n"
+"    lista med förväntat tillstånd och värdets kvalitet\n"
+"    (se defs.py). Med detta kommando skapas en PDF\n"
+"    för varje heuristik så att värdena kan justeras."
 
 #: sdaps/cmdline/boxgallery.py:40
 msgid ""
 "Reruns part of the recognition process and retrieves debug images from this "
 "step."
 msgstr ""
+"Kör om en del av identifieringen och hämtar felsökningsbilder från steget."
 
 #: sdaps/cmdline/convert.py:30
 msgid "Convert a set of images to the correct image format."
-msgstr ""
+msgstr "Konvertera en uppsättning bilder till rätt bildformat."
 
 #: sdaps/cmdline/convert.py:31
 msgid ""
@@ -213,39 +239,51 @@ msgid ""
 "may facilitate\n"
 "        working with photos of questionnaires instead of scans."
 msgstr ""
+"Det här kommandot kan användas om du har skannat filer i\n"
+"    ett annat format än det förväntade svartvita TIFF-formatet. Alla angivna "
+"filer\n"
+"    läses in, konverteras till svartvitt och lagras i en TIFF-fil med\n"
+"    flera sidor och 1 bit per pixel. Du kan även välja \"3D-"
+"transformering\",\n"
+"    vilket kan underlätta arbete med foton av enkäter i stället för "
+"skanningar."
 
 #: sdaps/cmdline/convert.py:38
 msgid ""
 "Do a 3D-transformation after finding the corner marks.\n"
 "    If they are not found, the image will be processed as-is."
 msgstr ""
+"Gör en 3D-transformering när hörnmarkeringarna hittats.\n"
+"    Om de inte hittas bearbetas bilden som den är."
 
 #: sdaps/cmdline/convert.py:44
 msgid "The location of the output file."
-msgstr ""
+msgstr "Sökvägen till utdatafilen."
 
 #: sdaps/cmdline/convert.py:57
 msgid "No output filename specified!"
-msgstr ""
+msgstr "Inget namn på utdatafilen har angetts!"
 
 #: sdaps/cmdline/cover.py:27
 msgid "Create a cover for the questionnaires."
-msgstr ""
+msgstr "Skapa ett omslag till enkäterna."
 
 #: sdaps/cmdline/cover.py:28
 msgid ""
 "This command creates a cover page for questionnaires. All\n"
 "    the metadata of the survey will be printed on the page."
 msgstr ""
+"Det här kommandot skapar en omslagssida för enkäter. Alla\n"
+"    metadata för undersökningen skrivs ut på sidan."
 
 #: sdaps/cmdline/cover.py:31
 #, python-format
 msgid "Filename to store the data to (default: cover_%%i.pdf)"
-msgstr ""
+msgstr "Filnamn för lagring av data (standard: cover_%%i.pdf)"
 
 #: sdaps/cmdline/csvdata.py:36
 msgid "Export data to CSV file."
-msgstr ""
+msgstr "Exportera data till en CSV-fil."
 
 #: sdaps/cmdline/csvdata.py:37
 msgid ""
@@ -253,36 +291,39 @@ msgid ""
 "    which defines questionnaire_id and global_id, and a column for each\n"
 "    checkbox and textfield."
 msgstr ""
+"Exportera data till en CSV-fil. Första raden är en rubrikrad\n"
+"    som anger questionnaire_id och global_id samt en kolumn för varje\n"
+"    kryssruta och textfält."
 
 #: sdaps/cmdline/csvdata.py:43
 #, python-format
 msgid "Filename to store the data to (default: data_%%i.csv)"
-msgstr ""
+msgstr "Filnamn för lagring av data (standard: data_%%i.csv)"
 
 #: sdaps/cmdline/csvdata.py:45
 msgid "The delimiter used in the CSV file (default ',')"
-msgstr ""
+msgstr "Avgränsare i CSV-filen (standard ',')"
 
 #: sdaps/cmdline/csvdata.py:49 sdaps/cmdline/feather.py:40
 #: sdaps/cmdline/report.py:33 sdaps/cmdline/reporttex.py:55
 msgid "Filter to only export a partial dataset."
-msgstr ""
+msgstr "Filtrera för att bara exportera en del av datamängden."
 
 #: sdaps/cmdline/csvdata.py:51
 msgid "Export images of freeform fields."
-msgstr ""
+msgstr "Exportera bilder av fritextfält."
 
 #: sdaps/cmdline/csvdata.py:57
 msgid "Export an image for each question that includes all boxes."
-msgstr ""
+msgstr "Exportera en bild för varje fråga som innehåller alla rutor."
 
 #: sdaps/cmdline/csvdata.py:63
 msgid "Export the recognition quality for each checkbox."
-msgstr ""
+msgstr "Exportera identifieringskvaliteten för varje kryssruta."
 
 #: sdaps/cmdline/csvdata.py:71
 msgid "Import data to from a CSV file."
-msgstr ""
+msgstr "Importera data från en CSV-fil."
 
 #: sdaps/cmdline/csvdata.py:72
 msgid ""
@@ -292,23 +333,31 @@ msgid ""
 "    as you need to specifiy the questionnaire ID to select the sheet\n"
 "    which should be updated."
 msgstr ""
+"Importera data från en CSV-fil. Första raden är en rubrikrad\n"
+"    som anger questionnaire_id och global_id samt en kolumn för varje\n"
+"    kryssruta och textfält. Observera att importen för närvarande är mycket "
+"begränsad,\n"
+"    eftersom du måste ange enkät-ID för att välja det blad\n"
+"    som ska uppdateras."
 
 #: sdaps/cmdline/csvdata.py:80
 msgid "The file to import."
-msgstr ""
+msgstr "Filen som ska importeras."
 
 #: sdaps/cmdline/feather.py:36
 msgid "Export data to feather file."
-msgstr ""
+msgstr "Exportera data till en Feather-fil."
 
 #: sdaps/cmdline/feather.py:38
 #, python-format
 msgid "Filename to store the data to (default: data_%%i.feather)"
-msgstr ""
+msgstr "Filnamn för lagring av data (standard: data_%%i.feather)"
 
 #: sdaps/cmdline/gui.py:28
 msgid "Launch a GUI. You can view and alter the (recognized) answers with it."
 msgstr ""
+"Starta ett grafiskt gränssnitt. Där kan du visa och ändra de identifierade "
+"svaren."
 
 #: sdaps/cmdline/gui.py:29
 msgid ""
@@ -317,14 +366,18 @@ msgid ""
 "it.\n"
 "    "
 msgstr ""
+"Det här kommandot startar ett grafiskt\n"
+"    gränssnitt där du kan korrigera svar.\n"
+"    Kör \"recognize\" innan du använder det.\n"
+"    "
 
 #: sdaps/cmdline/gui.py:34
 msgid "Filter to only show a partial dataset."
-msgstr ""
+msgstr "Filtrera för att bara visa en del av datamängden."
 
 #: sdaps/cmdline/ids.py:29
 msgid "Export and import questionnaire IDs."
-msgstr ""
+msgstr "Exportera och importera enkät-ID:n."
 
 #: sdaps/cmdline/ids.py:30
 msgid ""
@@ -334,19 +387,23 @@ msgid ""
 "command,\n"
 "    which will give you the PDF at the same time."
 msgstr ""
+"Det här kommandot kan importera och exportera enkät- ID:n.\n"
+"    Det är bara meningsfullt i projekt där ett sådant ID\n"
+"    skrivs ut på enkäten. Observera att du även kan lägga\n"
+"    till ID:n med kommandot stamp, som samtidigt ger dig PDF-filen."
 
 #: sdaps/cmdline/ids.py:35
 #, python-format
 msgid "Filename to store the data to (default: ids_%%i)"
-msgstr ""
+msgstr "Filnamn för lagring av data (standard: ids_%%i)"
 
 #: sdaps/cmdline/ids.py:38
 msgid "Add IDs to the internal list from the specified file."
-msgstr ""
+msgstr "Lägg till ID:n från den angivna filen i den interna listan."
 
 #: sdaps/cmdline/info.py:28
 msgid "Display and modify metadata of project."
-msgstr ""
+msgstr "Visa och ändra projektets metadata."
 
 #: sdaps/cmdline/info.py:29
 msgid ""
@@ -356,26 +413,31 @@ msgid ""
 "    on the report. The only key that always exist is \"title\".\n"
 "    If no key is given then a list of defined keys is printed."
 msgstr ""
+"Det här kommandot låter dig ändra metadata för SDAPS-\n"
+"    projektet. Du kan ändra, lägga till och ta bort valfria nycklar som "
+"skrivs ut\n"
+"    i rapporten. Den enda nyckel som alltid finns är \"title\".\n"
+"    Om ingen nyckel anges visas en lista över definierade nycklar."
 
 #: sdaps/cmdline/info.py:36
 msgid "Delete the key and value pair."
-msgstr ""
+msgstr "Ta bort nyckeln och värdet."
 
 #: sdaps/cmdline/info.py:40
 msgid "The key to display or modify."
-msgstr ""
+msgstr "Nyckeln som ska visas eller ändras."
 
 #: sdaps/cmdline/info.py:44
 msgid "Set the given key to this value."
-msgstr ""
+msgstr "Tilldela den angivna nyckeln detta värde."
 
 #: sdaps/cmdline/info.py:69
 msgid "Existing fields:\n"
-msgstr ""
+msgstr "Befintliga fält:\n"
 
 #: sdaps/cmdline/recognize.py:28
 msgid "Run the optical mark recognition."
-msgstr ""
+msgstr "Kör optisk märkesigenkänning."
 
 #: sdaps/cmdline/recognize.py:29
 msgid ""
@@ -384,21 +446,26 @@ msgid ""
 "already\n"
 "    run or manual changes were made."
 msgstr ""
+"Går igenom alla bilder och kör optisk märkes-\n"
+"    igenkänning. Bladen utvärderas på nytt även om \"recognize\" redan\n"
+"    har körts eller manuella ändringar har gjorts."
 
 #: sdaps/cmdline/recognize.py:34
 msgid ""
 "Only identify the page properties, but don't recognize the checkbox states."
-msgstr ""
+msgstr "Identifiera bara sidornas egenskaper, utan att läsa av kryssrutorna."
 
 #: sdaps/cmdline/recognize.py:39
 msgid ""
 "Rerun the recognition for all pages. The default is to skip all pages that "
 "were recognized or verified already."
 msgstr ""
+"Kör om identifieringen för alla sidor. Som standard hoppas redan "
+"identifierade eller verifierade sidor över."
 
 #: sdaps/cmdline/reorder.py:26
 msgid "Reorder pages according to questionnaire ID."
-msgstr ""
+msgstr "Ordna om sidorna efter enkät-ID."
 
 #: sdaps/cmdline/reorder.py:27
 msgid ""
@@ -411,65 +478,77 @@ msgid ""
 "recognition.\n"
 "    "
 msgstr ""
+"Det här kommandot ordnar om alla sidor efter\n"
+"    redan identifierade enkät-ID:n. Lägg till alla filer i\n"
+"    projektet och kör sedan en partiell identifiering med\n"
+"    \"recognize --identify\". Därefter kör du detta kommando för\n"
+"    att ordna om data inför den fullständiga identifieringen.\n"
+"    "
 
 #: sdaps/cmdline/report.py:27
 msgid "Create a PDF report using reportlab."
-msgstr ""
+msgstr "Skapa en PDF-rapport med reportlab."
 
 #: sdaps/cmdline/report.py:28
 msgid ""
 "This command creates a PDF report using reportlab that\n"
 "    contains statistics and if selected the freeform fields."
 msgstr ""
+"Det här kommandot skapar en PDF-rapport med reportlab som\n"
+"    innehåller statistik och, om så valts, fritextfälten."
 
 #: sdaps/cmdline/report.py:35
 msgid "Create a filtered report for every checkbox."
-msgstr ""
+msgstr "Skapa en filtrerad rapport för varje kryssruta."
 
 #: sdaps/cmdline/report.py:38
 msgid "Short format (without freeform text fields)."
-msgstr ""
+msgstr "Kort format (utan fritextfält)."
 
 #: sdaps/cmdline/report.py:43
 msgid "Detailed output. (default)"
-msgstr ""
+msgstr "Detaljerade utdata. (Standard)"
 
 #: sdaps/cmdline/report.py:49 sdaps/cmdline/reporttex.py:33
 msgid ""
 "Do not include original images in the report. This is useful if there are "
 "privacy concerns."
 msgstr ""
+"Ta inte med originalbilder i rapporten. Det är användbart om det finns "
+"integritetsproblem."
 
 #: sdaps/cmdline/report.py:54 sdaps/cmdline/reporttex.py:38
 msgid "Do not use substitutions instead of images."
-msgstr ""
+msgstr "Använd inte ersättningar i stället för bilder."
 
 #: sdaps/cmdline/report.py:60 sdaps/cmdline/reporttex.py:49
 msgid "The paper size used for the output (default: locale dependent)"
-msgstr ""
+msgstr "Pappersstorlek för utdata (standard: beror på språkregion)"
 
 #: sdaps/cmdline/report.py:63 sdaps/cmdline/reporttex.py:52
 #, python-format
 msgid "Filename to store the data to (default: report_%%i.pdf)"
-msgstr ""
+msgstr "Filnamn för lagring av data (standard: report_%%i.pdf)"
 
 #: sdaps/cmdline/reporttex.py:27
 msgid "Create a PDF report using LaTeX."
-msgstr ""
+msgstr "Skapa en PDF-rapport med LaTeX."
 
 #: sdaps/cmdline/reporttex.py:28
 msgid ""
 "This command creates a PDF report using LaTeX that\n"
 "    contains statistics and freeform fields."
 msgstr ""
+"Det här kommandot skapar en PDF-rapport med LaTeX som\n"
+"    innehåller statistik och fritextfält."
 
 #: sdaps/cmdline/reporttex.py:44
 msgid "Save the generated TeX files instead of the final PDF."
-msgstr ""
+msgstr "Spara de genererade TeX-filerna i stället för den slutliga PDF-filen."
 
 #: sdaps/cmdline/reset.py:26
 msgid "Reset project into original state."
-msgstr ""
+msgstr "Återställ projektet till ursprungligt skick."
 
 #: sdaps/cmdline/reset.py:27
 msgid ""
@@ -477,10 +556,14 @@ msgid ""
 "    will be discarded and only the empty project is left.\n"
 "    "
 msgstr ""
+"Det här kommandot återställer hela\n"
+"    projektet. Alla data kastas och\n"
+"    bara det tomma projektet blir kvar.\n"
+"    "
 
 #: sdaps/cmdline/setup.py:29
 msgid "Create a new survey using a LaTeX document."
-msgstr ""
+msgstr "Skapa en ny undersökning med ett LaTeX-dokument."
 
 #: sdaps/cmdline/setup.py:30
 msgid ""
@@ -488,28 +571,33 @@ msgid ""
 "    be using the SDAPS class. All the metadata and options for the project\n"
 "    can be set inside the LaTeX document."
 msgstr ""
+"Skapa en ny undersökning från ett LaTeX-dokument. Du måste\n"
+"    använda SDAPS-klassen. Alla metadata och alternativ för projektet\n"
+"    kan anges i LaTeX-dokumentet."
 
 #: sdaps/cmdline/setup.py:36
 msgid "The LaTeX Document"
-msgstr ""
+msgstr "LaTeX-dokumentet"
 
 #: sdaps/cmdline/setup.py:38
 msgid ""
 "Additional files that are required by the LaTeX document and need to be "
 "copied into the project directory."
 msgstr ""
+"Ytterligare filer som LaTeX-dokumentet kräver och som måste kopieras till "
+"projektkatalogen."
 
 #: sdaps/cmdline/setup.py:41
 msgid "The engine to use to compile LaTeX documents."
-msgstr ""
+msgstr "Motorn som används för att kompilera LaTeX-dokument."
 
 #: sdaps/cmdline/setup.py:45
 msgid "Additional questions that are not part of the questionnaire."
-msgstr ""
+msgstr "Ytterligare frågor som inte ingår i enkäten."
 
 #: sdaps/cmdline/stamp.py:26
 msgid "Add marks for automatic processing."
-msgstr ""
+msgstr "Lägg till markeringar för automatisk bearbetning."
 
 #: sdaps/cmdline/stamp.py:27
 msgid ""
@@ -518,107 +606,114 @@ msgid ""
 "questionnaire\n"
 "    IDs."
 msgstr ""
+"Det här kommandot skapar det utskrivbara dokumentet. Beroende på\n"
+"    projektets inställningar måste du ange en källa för enkät-\n"
+"    ID:n."
 
 #: sdaps/cmdline/stamp.py:33
 msgid ""
 "If using questionnaire IDs, create N questionnaires with randomized IDs."
-msgstr ""
+msgstr "Om enkät-ID:n används, skapa N enkäter med slumpmässiga ID:n."
 
 #: sdaps/cmdline/stamp.py:36
 msgid ""
 "If using questionnaire IDs, create questionnaires from the IDs read from the "
 "specified file."
 msgstr ""
+"Om enkät-ID:n används, skapa enkäter från ID:n som lästs från den angivna "
+"filen."
 
 #: sdaps/cmdline/stamp.py:39
 msgid "If using questionnaire IDs, create questionnaires for all stored IDs."
-msgstr ""
+msgstr "Om enkät-ID:n används, skapa enkäter för alla lagrade ID:n."
 
 #: sdaps/cmdline/stamp.py:42
 #, python-format
 msgid "Filename to store the data to (default: stamp_%%i.pdf)"
-msgstr ""
+msgstr "Filnamn för lagring av data (standard: stamp_%%i.pdf)"
 
 #: sdaps/convert/__init__.py:37
 #, python-format
 msgid "Could not apply 3D-transformation to image '%s', page %i!"
-msgstr ""
+msgstr "Kunde inte tillämpa 3D-transformering på bilden '%s', sida %i!"
 
 #: sdaps/cover/__init__.py:40
 msgid "SDAPS questionnaire"
-msgstr ""
+msgstr "SDAPS-enkät"
 
 #: sdaps/csvdata/buddies.py:78
 #, python-format
 msgid "Not importing unknown questionnaire ID \"%s\""
-msgstr ""
+msgstr "Importerar inte okänt enkät-ID \"%s\""
 
 #: sdaps/gui/__init__.py:60
 msgid ""
 "The survey does not have any images! Please add images (and run recognize) "
 "before using the GUI."
 msgstr ""
+"Undersökningen saknar bilder! Lägg till bilder (och kör recognize) innan du "
+"använder gränssnittet."
 
 #: sdaps/gui/__init__.py:212
 msgid "Page|Invalid"
-msgstr ""
+msgstr "Page|Page|Ogiltig"
 
 #: sdaps/gui/__init__.py:215
 #, python-format
 msgid "Page %i"
 msgid_plural "Page %i"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sida %i"
+msgstr[1] "Sidor %i"
 
 #: sdaps/gui/__init__.py:257
 msgid "Copyright © 2007-2014 The SDAPS Authors"
-msgstr ""
+msgstr "Copyright © 2007-2014 The SDAPS Authors"
 
 #: sdaps/gui/__init__.py:259
 msgid "Scripts for data acquisition with paper based surveys"
-msgstr ""
+msgstr "Skript för datainsamling med pappersbaserade enkäter"
 
 #: sdaps/gui/__init__.py:260
 msgid "http://sdaps.org"
-msgstr ""
+msgstr "http://sdaps.org"
 
 #: sdaps/gui/__init__.py:261
 msgid "translator-credits"
-msgstr ""
+msgstr "Översättare"
 
 #: sdaps/gui/__init__.py:306
 #, python-format
 msgid " of %i"
-msgstr ""
+msgstr " av %i"
 
 #: sdaps/gui/__init__.py:307
 #, python-format
 msgid "Recognition Quality: %.2f"
-msgstr ""
+msgstr "Identifieringskvalitet: %.2f"
 
 #: sdaps/gui/__init__.py:323
 msgid ""
 "You have reached the first page of the survey. Would you like to go to the "
 "last page?"
-msgstr ""
+msgstr "Du har nått undersökningens första sida. Vill du gå till sista sidan?"
 
 #: sdaps/gui/__init__.py:325
 msgid "Go to last page"
-msgstr ""
+msgstr "Gå till sista sidan"
 
 #: sdaps/gui/__init__.py:347
 msgid ""
 "You have reached the last page of the survey. Would you like to go to the "
 "first page?"
-msgstr ""
+msgstr "Du har nått undersökningens sista sida. Vill du gå till första sidan?"
 
 #: sdaps/gui/__init__.py:349
 msgid "Go to first page"
-msgstr ""
+msgstr "Gå till första sidan"
 
 #: sdaps/gui/__init__.py:466
 msgid "Close without saving"
-msgstr ""
+msgstr "Stäng utan att spara"
 
 #: sdaps/gui/__init__.py:470
 msgid ""
@@ -626,103 +721,114 @@ msgid ""
 "\n"
 "If you do not save you may lose data."
 msgstr ""
+"<b>Spara projektet innan du stänger?</b>\n"
+"\n"
+"Om du inte sparar kan du förlora data."
 
 #: sdaps/gui/main_window.ui:16
 msgid "Forward"
-msgstr ""
+msgstr "Framåt"
 
 #: sdaps/gui/main_window.ui:23
 msgid "Previous"
-msgstr ""
+msgstr "Föregående"
 
 #: sdaps/gui/main_window.ui:30
 msgid "Zoom In"
-msgstr ""
+msgstr "Zooma in"
 
 #: sdaps/gui/main_window.ui:37
 msgid "Zoom Out"
-msgstr ""
+msgstr "Zooma ut"
 
 #: sdaps/gui/main_window.ui:45
 msgid "SDAPS"
-msgstr ""
+msgstr "SDAPS"
 
 #: sdaps/gui/main_window.ui:61
 msgid "_File"
-msgstr ""
+msgstr "_Arkiv"
 
 #: sdaps/gui/main_window.ui:114
 msgid "_View"
-msgstr ""
+msgstr "_Visa"
 
 #: sdaps/gui/main_window.ui:146
 msgid "_Help"
-msgstr ""
+msgstr "_Hjälp"
 
 #: sdaps/gui/main_window.ui:268
 msgid "Recognize Page"
-msgstr ""
+msgstr "Identifiera sida"
 
 #: sdaps/gui/main_window.ui:359
 msgid "Page Rotated"
-msgstr ""
+msgstr "Sidan roterad"
 
 #: sdaps/gui/main_window.ui:385
 msgid "Sort by Quality"
-msgstr ""
+msgstr "Sortera efter kvalitet"
 
 #: sdaps/gui/main_window.ui:403
 msgid "label"
-msgstr ""
+msgstr "etikett"
 
 #: sdaps/gui/widget_buddies.py:56
 msgid "<b>Global Properties</b>"
-msgstr ""
+msgstr "<b>Globala egenskaper</b>"
 
 #: sdaps/gui/widget_buddies.py:60
 msgid "Sheet valid"
-msgstr ""
+msgstr "Bladet är giltigt"
 
 #: sdaps/gui/widget_buddies.py:61
 msgid "Sheet Verified"
-msgstr ""
+msgstr "Bladet verifierat"
 
 #: sdaps/gui/widget_buddies.py:62
 msgid "Page Verified"
-msgstr ""
+msgstr "Sidan verifierad"
 
 #: sdaps/gui/widget_buddies.py:63 sdaps/gui/widget_buddies.py:73
 msgid "Empty"
-msgstr ""
+msgstr "Tom"
 
 #: sdaps/gui/widget_buddies.py:84 sdaps/gui/widget_buddies.py:115
 msgid "<b>Questionnaire ID: </b>"
-msgstr ""
+msgstr "<b>Enkät-ID: </b>"
 
 #: sdaps/image/__init__.py:48
 msgid ""
 "It appears you have not build the C extension. Please run \"./setup.py "
 "build\" in the toplevel directory."
 msgstr ""
+"Det verkar som att C-tillägget inte har byggts. Kör \"./setup.py build\" i "
+"katalogen på översta nivån."
 
 #: sdaps/utils/latex.py:32
 msgid ""
 "The latex character map is missing! Please build it using the supplied tool "
 "(create-latexmap.py)."
 msgstr ""
+"Teckenkartan för LaTeX saknas! Skapa den med det medföljande verktyget "
+"(create-latexmap.py)."
 
 #: sdaps/utils/latex.py:76
 msgid ""
 "Generated string for LaTeX contains unicode characters. This is likely fine!"
 msgstr ""
+"Den genererade strängen för LaTeX innehåller Unicode-tecken. Det är troligen "
+"helt i sin ordning!"
 
 #: sdaps/utils/opencv.py:35
 msgid "Cannot convert PDF files as poppler is not installed or usable!"
 msgstr ""
+"Det går inte att konvertera PDF-filer eftersom poppler saknas eller inte "
+"fungerar!"
 
 #: sdaps/utils/opencv.py:44
 msgid "File does not exist"
-msgstr ""
+msgstr "Filen finns inte"
 
 #. The old code used to first filter, and then run; but that is
 #. a bit ineffective in a way
@@ -730,73 +836,77 @@ msgstr ""
 #, python-format
 msgid "%i sheet"
 msgid_plural "%i sheets"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%i blad"
+msgstr[1] "%i blad"
 
 #: sdaps/model/survey.py:453
 #, python-format
 msgid "Processed %i of %i sheets, took %f seconds"
-msgstr ""
+msgstr "Bearbetade %i av %i blad på %f sekunder"
 
 #: sdaps/model/survey.py:500
 msgid ""
 "A questionnaire that is printed in duplex needs an even amount of pages!"
-msgstr ""
+msgstr "En dubbelsidigt utskriven enkät måste ha ett jämnt antal sidor!"
 
 #: sdaps/model/survey.py:504
 msgid ""
 "The 'classic' style only supports a maximum of six pages! Use the 'code128' "
 "style if you require more pages."
 msgstr ""
+"Stilen 'classic' stöder högst sex sidor! Använd stilen 'code128' om du "
+"behöver fler sidor."
 
 #: sdaps/model/survey.py:517
 msgid "IDs need to be integers in \"classic\" style!"
-msgstr ""
+msgstr "ID:n måste vara heltal i stilen \"classic\"!"
 
 #: sdaps/model/survey.py:523
 #, python-format
 msgid "Invalid character %s in questionnaire ID \"%s\" in \"code128\" style!"
-msgstr ""
+msgstr "Ogiltigt tecken %s i enkät-ID \"%s\" i stilen \"code128\"!"
 
 #: sdaps/model/survey.py:527
 msgid ""
 "SDAPS cannot draw a questionnaire ID with the \"custom\" style. Do this "
 "yourself somehow!"
 msgstr ""
+"SDAPS kan inte rita ett enkät-ID med stilen \"custom\". Du måste ordna det "
+"själv!"
 
 #. in simplex mode every page will have a matrix; it might be a None
 #. matrix though
 #: sdaps/recognize/buddies.py:76
 #, python-format
 msgid "%s, %i: Matrix not recognized."
-msgstr ""
+msgstr "%s, %i: Matrisen identifierades inte."
 
 #: sdaps/recognize/buddies.py:85
 #, python-format
 msgid "%s, %i: Rotation not found."
-msgstr ""
+msgstr "%s, %i: Rotation hittades inte."
 
 #. Copy the rotation over (if required) and print warning if the rotation is unknown
 #: sdaps/recognize/buddies.py:89
 #, python-format
 msgid "Neither %s, %i or %s, %i has a known rotation!"
-msgstr ""
+msgstr "Varken %s, %i eller %s, %i har en känd rotation!"
 
 #: sdaps/recognize/buddies.py:101
 #, python-format
 msgid "%s, %i: Matrix not recognized (again)."
-msgstr ""
+msgstr "%s, %i: Matrisen identifierades inte (igen)."
 
 #: sdaps/recognize/buddies.py:115
 #, python-format
 msgid "%s, %i: Could not get page number."
-msgstr ""
+msgstr "%s, %i: Det gick inte att läsa sidnumret."
 
 #. Whoa, that should not happen.
 #: sdaps/recognize/buddies.py:135
 #, python-format
 msgid "Neither %s, %i or %s, %i has a known page number!"
-msgstr ""
+msgstr "Varken %s, %i eller %s, %i har ett känt sidnummer!"
 
 #. We don't touch the ignore flag in this case
 #. Simply print a message as this should *never* happen
@@ -808,52 +918,59 @@ msgid ""
 "inserting dummy pages. Maybe you did a simplex scan but added it in duplex "
 "mode? The pages in question are %s, %i and %s, %i."
 msgstr ""
+"Ett enkelsidigt dokument har två intilliggande sidor med kända sidnummer. "
+"Det ska inte kunna hända eftersom även enkelsidiga skanningar omvandlas till "
+"dubbelsidiga genom att tomma sidor läggs in. Har du skannat enkelsidigt men "
+"lagt till det som dubbelsidigt? Sidorna i fråga är %s, %i och %s, %i."
 
 #: sdaps/recognize/buddies.py:163
 #, python-format
 msgid "Images %s, %i and %s, %i do not have consecutive page numbers!"
-msgstr ""
+msgstr "Bilderna %s, %i och %s, %i har inte sidnummer i följd!"
 
 #: sdaps/recognize/buddies.py:179
 #, python-format
 msgid "No page number for page %s, %i exists."
-msgstr ""
+msgstr "Sidnummer saknas för sidan %s, %i."
 
 #: sdaps/recognize/buddies.py:184
 #, python-format
 msgid "Page number for page %s, %i already used by another image."
-msgstr ""
+msgstr "Sidnumret för sidan %s, %i används redan av en annan bild."
 
 #: sdaps/recognize/buddies.py:190
 #, python-format
 msgid "Page number %i for page %s, %i is out of range."
-msgstr ""
+msgstr "Sidnummer %i för sidan %s, %i ligger utanför intervallet."
 
 #: sdaps/recognize/buddies.py:207
 #, python-format
 msgid "%s, %i: Could not read survey ID, but should be able to."
 msgstr ""
+"%s, %i: Det gick inte att läsa enkätundersökningens ID trots att det borde "
+"gå."
 
 #: sdaps/recognize/buddies.py:211
 #, python-format
 msgid "Could not read survey ID of either %s, %i or %s, %i!"
 msgstr ""
+"Det gick inte att läsa undersökningens ID för vare sig %s, %i eller %s, %i!"
 
 #. Broken survey ID ...
 #: sdaps/recognize/buddies.py:218
 #, python-format
 msgid "Got a wrong survey ID (%s, %i)! It is %s, but should be %i."
-msgstr ""
+msgstr "Felaktigt undersöknings-ID (%s, %i)! Det är %s men borde vara %i."
 
 #: sdaps/recognize/buddies.py:240
 #, python-format
 msgid "%s, %i: Could not read questionnaire ID, but should be able to."
-msgstr ""
+msgstr "%s, %i: Det gick inte att läsa enkät-ID trots att det borde gå."
 
 #: sdaps/recognize/buddies.py:246
 #, python-format
 msgid "Could not read questionnaire ID of either %s, %i or %s, %i!"
-msgstr ""
+msgstr "Det gick inte att läsa enkät-ID för vare sig %s, %i eller %s, %i!"
 
 #: sdaps/recognize/buddies.py:276
 msgid ""
@@ -861,86 +978,88 @@ msgid ""
 "use filters with this survey! You have to run a \"reorder\" step for this to "
 "work properly!"
 msgstr ""
+"Olika ID:n hittades på olika sidor för minst ett blad! Använd *INTE* filter "
+"med den här undersökningen! Kontrollera de skannade sidorna först."
 
 #: sdaps/recognize/buddies.py:337
 msgid "No style buddy loaded. This needs to be done for the \"custom\" style!"
-msgstr ""
+msgstr "Ingen stilhjälpare har lästs in. Det krävs för stilen \"custom\"!"
 
 #: sdaps/report/answers.py:188
 #, python-format
 msgid "Answers: %i"
-msgstr ""
+msgstr "Svar: %i"
 
 #: sdaps/report/answers.py:190
 #, python-format
 msgid "Mean: %.2f"
-msgstr ""
+msgstr "Medelvärde: %.2f"
 
 #: sdaps/report/answers.py:192
 #, python-format
 msgid "Standard Deviation: %.2f"
-msgstr ""
+msgstr "Standardavvikelse: %.2f"
 
 #: sdaps/report/__init__.py:75 sdaps/reporttex/__init__.py:140
 msgid "Turned in Questionnaires"
-msgstr ""
+msgstr "Inlämnade enkäter"
 
 #: sdaps/report/__init__.py:92 sdaps/reporttex/__init__.py:139
 msgid "sdaps report"
-msgstr ""
+msgstr "sdaps-rapport"
 
 #: sdaps/reset/__init__.py:30
 msgid "Removing stored data..."
-msgstr ""
+msgstr "Tar bort lagrade data..."
 
 #: sdaps/reset/__init__.py:55
 msgid "Failed to delete file {}: {}"
-msgstr ""
+msgstr "Det gick inte att radera filen {}: {}"
 
 #: sdaps/setup/buddies.py:62
 #, python-format
 msgid "Head %(l0)i got no title."
-msgstr ""
+msgstr "Rubrik %(l0)i saknar titel."
 
 #: sdaps/setup/buddies.py:74
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i got no question."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i saknar fråga."
 
 #: sdaps/setup/buddies.py:114
 #, python-format
 msgid "Error in question \"%s\""
-msgstr ""
+msgstr "Fel i frågan \"%s\""
 
 #: sdaps/setup/buddies.py:118
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i got no boxes."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i saknar rutor."
 
 #: sdaps/setup/buddies.py:167
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i lower box out of range."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i nedre rutan ligger utanför intervallet."
 
 #: sdaps/setup/buddies.py:172
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i upper box out of range."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i övre rutan ligger utanför intervallet."
 
 #: sdaps/setup/buddies.py:177
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i lower box not before upper box."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i nedre rutan kommer inte före den övre."
 
 #: sdaps/setup/buddies.py:213
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i got not exactly two answers."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i har inte exakt två svar."
 
 #: sdaps/setup/buddies.py:234
 #, python-format
 msgid "%(class)s %(l0)i.%(l1)i got not exactly one box."
-msgstr ""
+msgstr "%(class)s %(l0)i.%(l1)i har inte exakt en ruta."
 
 #: sdaps/stamp/__init__.py:38
 msgid ""
@@ -948,6 +1067,9 @@ msgid ""
 "will be identical as the survey has been configured to not use questionnaire "
 "IDs for each sheet."
 msgstr ""
+"Du får inte ange antalet blad för den här undersökningen. Alla enkäter blir "
+"identiska eftersom undersökningen har konfigurerats utan enkät-ID för varje "
+"blad."
 
 #: sdaps/stamp/__init__.py:76
 msgid ""
@@ -955,6 +1077,9 @@ msgid ""
 "will be unique. You need to use on of the options to add new IDs or use the "
 "existing ones."
 msgstr ""
+"Undersökningen har konfigurerats för enkät-ID:n. Varje enkät blir unik. "
+"Använd ett av alternativen för att lägga till nya ID:n eller använd de "
+"befintliga."
 
 #: sdaps/stamp/latex.py:18
 msgid ""
@@ -962,61 +1087,67 @@ msgid ""
 "not have different questionnaire IDs printed on each sheet.\n"
 "I am going to do so anyways."
 msgstr ""
+"Det borde inte behövas någon stämpling av ett SDAPS-projekt som använder\n"
+"    LaTeX och saknar olika enkät-ID:n på varje blad. Jag gör det ändå."
 
 #: sdaps/stamp/latex.py:26
 #, python-format
 msgid "Running %s now multiple times to generate the stamped questionnaire."
-msgstr ""
+msgstr "Kör %s flera gånger för att skapa den stämplade enkäten."
 
 #: sdaps/stamp/latex.py:30 sdaps/setuptex/__init__.py:108
 #: sdaps/setuptex/__init__.py:149 sdaps/reporttex/__init__.py:162
 #, python-format
 msgid "Error running \"%s\" to compile the LaTeX file."
-msgstr ""
+msgstr "Fel när \"%s\" kördes för att kompilera LaTeX-filen."
 
 #: sdaps/stamp/latex.py:36
 #, python-format
 msgid ""
 "An error occured during creation of the report. Temporary files left in '%s'."
 msgstr ""
+"Ett fel uppstod när rapporten skapades. Tillfälliga filer finns kvar i '%s'."
 
 #: sdaps/setuptex/__init__.py:46
 msgid "The survey directory already exists."
-msgstr ""
+msgstr "Undersökningskatalogen finns redan."
 
 #: sdaps/setuptex/__init__.py:51
 #, python-format
 msgid "Unknown file type (%s). questionnaire_tex should be of type text/x-tex."
-msgstr ""
+msgstr "Okänd filtyp (%s). questionnaire_tex ska ha typen text/x-tex."
 
 #: sdaps/setuptex/__init__.py:52
 msgid "Will keep going, but expect failure!"
-msgstr ""
+msgstr "Fortsätter, men räkna med att det kan misslyckas!"
 
 #: sdaps/setuptex/__init__.py:57
 #, python-format
 msgid "Unknown file type (%s). additionalqobjects should be text/plain."
-msgstr ""
+msgstr "Okänd filtyp (%s). additionalqobjects ska vara text/plain."
 
 #: sdaps/setuptex/__init__.py:104
 #, python-format
 msgid "Running %s now multiple times to generate the questionnaire."
-msgstr ""
+msgstr "Kör %s flera gånger för att skapa enkäten."
 
 #: sdaps/setuptex/__init__.py:123
 msgid "Caught an Exception while parsing the SDAPS file. The current state is:"
 msgstr ""
+"Ett undantag inträffade när SDAPS-filen tolkades. Aktuellt tillstånd är:"
 
 #: sdaps/setuptex/__init__.py:137
 msgid ""
 "Some combination of options and project properties do not work. Aborted "
 "Setup."
 msgstr ""
+"En kombination av alternativ och projektegenskaper fungerar inte. "
+"Konfigurationen avbröts."
 
 #: sdaps/setuptex/__init__.py:144
 #, python-format
 msgid "Running %s now multiple imes to generate the questionnaire."
-msgstr ""
+msgstr "Kör %s flera gånger för att skapa enkäten."
 
 #: sdaps/setuptex/__init__.py:163
 msgid ""
@@ -1024,26 +1155,29 @@ msgid ""
 "You can for example check the questionnaire.log file for LaTeX compile "
 "errors."
 msgstr ""
+"Ett fel uppstod vid konfigurationen. Undersökningskatalogen finns kvar. Du "
+"kan till exempel kontrollera questionnaire.log efter LaTeX-kompileringsfel."
 
 #: sdaps/reporttex/__init__.py:107
 msgid "author|Unknown"
-msgstr ""
+msgstr "author|Okänd"
 
 #: sdaps/reporttex/__init__.py:138
 msgid "tex language|english"
-msgstr ""
+msgstr "tex language|swedish"
 
 #: sdaps/reporttex/__init__.py:155
 #, python-format
 msgid "The TeX project with the report data is located at '%s'."
-msgstr ""
+msgstr "TeX-projektet med rapportdata finns i '%s'."
 
 #: sdaps/reporttex/__init__.py:158
 #, python-format
 msgid "Running %s now multiple times to generate the report."
-msgstr ""
+msgstr "Kör %s flera gånger för att skapa rapporten."
 
 #: sdaps/reporttex/__init__.py:168
 #, python-format
 msgid "An occured during creation of the report. Temporary files left in '%s'."
 msgstr ""
+"Ett fel uppstod när rapporten skapades. Tillfälliga filer finns kvar i '%s'."
